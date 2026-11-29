@@ -1,0 +1,641 @@
+!바로가기 전체서비스
+
+naver.com##div[class*="service_card"]
+
+naver.com##div[class="store_area"]
+
+naver.com##div[class="custom_box"]
+
+!바로가기 footer
+
+naver.com##div[class="aside_footer"]
+
+!네이버페이 바로가기
+
+naver.com##div[id*="Pay"]
+
+!네이버톡 상단광고
+
+talks.naver.com##a[class*="AdBanner"]
+
+!네이버톡 참여 중인 톡 가이드
+
+talks.naver.com##div[class*="guide"]
+
+!네이버톡 지금 핫한 톡 전체
+
+talks.naver.com##div[class*="RecommendSection"]
+
+talks.naver.com##div[class*="link-talk_wrap"]
+
+talks.naver.com##div[class*="notice"]
+
+talks.naver.com##div[class*="RankTalkRecommendSection"]
+
+!네이버톡 크리에이터랑 톡 전체
+
+talks.naver.com##div[class*="SearchedTalkList"]
+
+!네이버톡 스포츠 전체
+
+talks.naver.com##div[class*="sports"]
+
+!네이버톡 상담-문의 나의 최근 예약-구매내역 전체
+
+talks.naver.com##div[class*="RecentPaidTalkList"]
+
+!알림-혜택 아이콘
+
+notify.naver.com##div[class="ico_benefit_wrap"]
+
+!알림-혜택 해택페이지 전체
+
+notify.naver.com##div[class="brick-vowel"]
+
+!검색창 오른쪽 광고
+
+naver.com##div[id="search-right-banner"]
+
+!로그인 화면 상단탭
+
+nid.naver.com##ul[class="menu_wrap"]
+
+!검색창 밑 바로가기
+
+!naver.com##ul[class*="shortcut_list"]
+
+!왼쪽 모듈 전체(뉴스, 추천)
+
+naver.com##div[class*="Layout-module__column_left"]
+
+!로그아웃 버튼
+
+naver.com##button[class*="logout"]
+
+!블로그 탭 이달의 블로그
+
+naver.com##div[class*="nodata_box"]
+
+!페이 탭 광고
+
+naver.com##a[href^="https://new-m.pay.naver.com/loan"]
+
+naver.com##a[href^="https://m-campaign.naver.com"]
+
+!증시 모듈
+
+naver.com##div[aria-label="증시"]
+
+!위젯보드 모듈
+
+naver.com##div[id="widgetboard"]
+
+!하단 배너 광고
+
+naver.com##a[class*="Layout-module__banner_area"]
+
+!우하단 설정 "더 많은 기능"
+
+naver.com##div[class*="SettingView-module__setting_title"]
+
+!우하단 서정 PC네이버앱 설치하기 Mac전용
+
+!대체 naver.com##a[class*="SettingView-module__link_install___"]
+
+naver.com##a[href^="https://apps.apple.com/"]
+
+!네이버 하단 Footer
+
+naver.com##div[id="footer"]
+
+!메일 상단 바로가기
+
+mail.naver.com##div[class*="list_box"]
+
+!앱 서랍 광고
+
+mail.naver.com##div[class*="banner"]
+
+!첨부
+
+mail.naver.com##a[class*="svg_attachments"]
+
+!TO
+
+mail.naver.com##a[class*="svg_to_me"]
+
+!내 메일함
+
+mail.naver.com##li[id*="my-folder"]
+
+!고객센터
+
+mail.naver.com##div[class="mailbox_item support"]
+
+!공지사항
+
+mail.naver.com##div[class*="notice"]
+
+!네이버 로고
+
+mail.naver.com##div[class*="footer"]
+
+!전체 답장
+
+mail.naver.com##div[class*="button_reply_all"]
+
+!전달
+
+mail.naver.com##div[class*="button_forward"]
+
+!툴바
+
+mail.naver.com##button[class*="button_task_dropdown "]
+
+!이웃
+
+cafe.naver.com##a[href^="/ca-fe/home/town"]
+
+!인기글
+
+cafe.naver.com##a[href^="/ca-fe/home/cafe-hots"]
+
+!하단 서브메뉴
+
+cafe.naver.com##div[class*="snb_menu"]
+
+cafe.naver.com##div[class*="editors_pick"]
+
+!이웃 소식
+
+cafe.naver.com##div[class*="section_home_town"]
+
+!이런 카페 어때요
+
+cafe.naver.com##div[class*="home_theme"]
+
+!보관함 쪽지
+
+cafe.naver.com##div[class*="note"]
+
+cafe.naver.com##div[class*="aside_notice_area"]
+
+!지원 스마트봇
+
+cafe.naver.com##div[class*="aside_link_area"]
+
+!카페 우측 인기글
+
+cafe.naver.com##div[class*="feed_popular"]
+
+cafe.naver.com##div[id*="button_town_cafe"]
+
+!가입카페 그룹순 기본그룹
+
+cafe.naver.com##ul[id*="group999CafeList"]
+
+!프로필 멤버십 플러스 광고
+
+!cafe.naver.com##a[class*="gnb_pay"]
+
+!cafe.naver.com##a[href="https://nid.naver.com/membership/join"]
+
+cafe.naver.com##div[class*="banner"]
+
+!대표 인기카페
+
+cafe.naver.com##div[id*="ia-info-data-emblem"]
+
+!카페 채팅
+
+cafe.naver.com##div[class*="ia-info-btn"]
+
+!최근 댓글 답글
+
+cafe.naver.com##div[id*="recent-reply"]
+
+!카페탈퇴하기
+
+cafe.naver.com##p[id*="cafe-secede"]
+
+!스마트봇
+
+cafe.naver.com##div[class*="banner_chatbot"]
+
+!바로가기 메뉴
+
+cafe.naver.com##div[id*="special-menu"]
+
+!대문 위 검색창
+
+cafe.naver.com##div[id*="info-search"]
+
+!대문 위 광고
+
+cafe.naver.com##div[class*="notice"]
+
+!대문
+
+cafe.naver.com##div[id*="cafe-intro"]
+
+!회원 글 구독
+
+cafe.naver.com##div[class*="subscript_area"]
+
+!Advert구역
+
+cafe.naver.com##div[class*="AdvertArea"]
+
+!서비스 바로가기
+
+blog.naver.com##div[class*="service"]
+
+blog.naver.com##div[class*="banner"]
+
+!핫토픽
+
+blog.naver.com##section[class*="hot_topic"]
+
+!주제별 추천 글
+
+blog.naver.com##div[class*="category_home"]
+
+blog.naver.com##div[class*="article"]
+
+blog.naver.com##div[ng-if*="isBuddyPost"]
+
+!블로그 가이드
+
+!blog.naver.com##div[class*="guide"]
+
+!블로그 공지사항
+
+blog.naver.com##div[class*="notice"]
+
+!블로그 우하단 바로가기
+
+blog.naver.com##div[class="area_link"]
+
+!블로그 첫, 글 축하드려요 이웃~
+
+blog.naver.com##div[id="buddyRecommendLayer"]
+
+!쇼핑Live
+
+shopping.naver.com##div[class*="live_area"]
+
+!쇼핑Best
+
+shopping.naver.com##div[class*="site_button"]
+
+!쇼핑 메뉴
+
+shopping.naver.com##div[class*="lnb_lnb"]
+
+!쇼핑 홈 배너
+
+shopping.naver.com##div[class*="homeBanner"]
+
+!쇼핑 바로가기
+
+shopping.naver.com##div[class*="shoppingHomeResponsive_category"]
+
+!오늘의 혜택
+
+shopping.naver.com##div[class*="today_benefit"]
+
+!지금 보고 있는 상품
+
+shopping.naver.com##div[class*="lookingProduct"]
+
+!당신을 위한
+
+shopping.naver.com##div[class*="forYouResponsive"]
+
+!트랜드Pick
+
+shopping.naver.com##div[class*="trendPick"]
+
+!쇼핑라이브
+
+shopping.naver.com##div[class*="liveResponsive"]
+
+!타임딜
+
+shopping.naver.com##div[class*="titleResponsive"]
+
+!도착보상
+
+shopping.naver.com##div[class*="logisticsResponsive"]
+
+!패션타운
+
+shopping.naver.com##div[class*="fashionTownResponsive"]
+
+!플러스딜
+
+shopping.naver.com##div[class*="plusdeal"]
+
+!산지직송
+
+shopping.naver.com##div[class*="themeResponsive"]
+
+!광고배너
+
+shopping.naver.com##div[class*="advertising"]
+
+!그외 광고
+
+shopping.naver.com##div[class*="mister"]
+
+shopping.naver.com##div[class*="moduleTabResponsive"]
+
+shopping.naver.com##div[class*="marketResponsive"]
+
+!쇼핑 footer
+
+shopping.naver.com##div[class*="footer"]
+
+!스튜디오 버튼
+
+chzzk.naver.com##div[class*="toolbar_studio"]
+
+!라운지티켓 버튼
+
+chzzk.naver.com##a[href^="https://game.naver.com/ticket"]
+
+!탐색
+
+chzzk.naver.com##div[class*="header_service"]
+
+!추천 채널
+
+chzzk.naver.com##div.navigator_wrapper__ruh6f:nth-of-type(2)
+
+chzzk.naver.com##div.navigator_wrapper__ruh6f:nth-of-type(3)
+
+!홈페이지 전체
+
+chzzk.naver.com##div[class*="home_container"]
+
+!홈페이지 일부
+
+!chzzk.naver.com##div[class*="recommend_live"]
+
+!chzzk.naver.com##section[class*="component_container"]
+
+!치즈랭킹
+
+chzzk.naver.com##div[class*="live_chatting_ranking"]
+
+!쾌적한 시청 환경을 위해 일부 메시지는 필터링 됩니다. 채팅
+
+chzzk.naver.com##div[class*="live_chatting_guide_inner"]
+
+!치즈채팅
+
+!chzzk.naver.com##div[class*="live_chatting_donation_message"]
+
+!채널 컨트롤패널
+
+chzzk.naver.com##div[class*="channel_profile_control"]
+
+!라이브 컨트롤패널
+
+chzzk.naver.com##div[class*="video_information_control"]
+
+!라이브 footer
+
+chzzk.naver.com##div[class*="live_information_footer"]
+
+!증권
+
+pay.naver.com##a[href="https://finance.naver.com"]
+
+!부동산
+
+pay.naver.com##a[href="https://land.naver.com"]
+
+!현장결제하면 포인트 뽑기
+
+pay.naver.com##div[class*="ADRewardListBenefit_banner-color-1"]
+
+!멤버쉽 추가적립
+
+pay.naver.com##div[class*="ADRewardListBenefit_banner-color-2"]
+
+!전환 가능 포인트
+
+pay.naver.com##div[class*="ADRewardListBenefit_banner-color-3"]
+
+!Tip
+
+pay.naver.com##div[class*="ADRewardListBenefit_banner-color-5"]
+
+!혜택 좋은 사용처
+
+pay.naver.com##div[class*="ADRewardListBenefit_banner-color-6"]
+
+!포인트를 더 모으고 싶다면?
+
+pay.naver.com##div[class*="area-title"]
+
+pay.naver.com##div[class*="ADRewardFilter"]
+
+pay.naver.com##div[class*="area-list"]
+
+!네이버페이 빈 광고공간
+
+pay.naver.com##div[class*="PayService_banner"]
+
+!네이버페이 사용처
+
+pay.naver.com##div[class*="RecommendedNpayFranchise"]
+
+!네이버페이 하단 이벤트
+
+pay.naver.com##div[class*="Notice"]
+
+!네이버페이 footer
+
+pay.naver.com##div[class*="Footer"]
+
+!디시 NFT 버튼
+
+dcinside.com##a[href="https://nft.dcinside.com"]
+
+!디시 어제 기록
+
+dcinside.com##div[class="gall_exposure"]
+
+!디시 실베 랭킹 버튼
+
+dcinside.com##button[class*="dcbest_rank_tab"]
+
+!디시 뉴스
+
+dcinside.com##div[class*="news_con"]
+
+!디시 개념글
+
+dcinside.com##div[class*="concept_con"]
+
+!디시 신설갤
+
+dcinside.com##div[class*="new_gall"]
+
+!디시 미디어
+
+dcinside.com##div[class*="dcmedia"]
+
+!디시 전체바로가기
+
+dcinside.com##div[class="dc_all"]
+
+!디시 검색 뉴스
+
+dcinside.com##div[class*="news_result"]
+
+!디시 검색 동영상
+
+dcinside.com##div[class*="video_result"]
+
+!디시 검색 다음
+
+dcinside.com##div[class*="daum"]
+
+!아카 광고
+
+arca.live##div[class*="ad"]
+
+!아카 하단 채널바로가기
+
+!arca.live##div[class*="summary-item-wrap"]
+
+!아카 공지사항
+
+arca.live##a[class*="notice-service"]
+
+arca.live##a[class*="notice-board"]
+
+!아카 사이드바
+
+arca.live##aside[class*="sidebar"]
+
+!아카 Footer
+
+arca.live##footer[class="footer"]
+
+!에펨 포텐 및 인기글
+
+fmkorea.com##.rd_ft > div:nth-of-type(3)
+
+!에펨 [연관게시판]자유쇼핑
+
+fmkorea.com##.content_dummy > p
+
+!에펨 인기글 및 공지
+
+fmkorea.com##tr[class*="notice"]
+
+!에펨 핫게시글 알림
+
+fmkorea.com###fm_alert
+
+!에펨 단축키
+
+fmkorea.com###sidebar
+
+!퀘이사존 상단 바로가기
+
+quasarzone.com##div[class="direct_move_wrap"]
+
+!퀘이사존 시계 오른쪽
+
+quasarzone.com##a[id="live-title"]
+
+!퀘이사존 게시판 공지
+
+quasarzone.com##div[class*="title"]
+
+!퀘이사존 오른쪽 패널
+
+quasarzone.com##div[class*="right"]
+
+!퀘이사존 알림
+
+quasarzone.com##div[class="general_push"]
+
+!퀘이사존 하단공간
+
+quasarzone.com##footer[id="footer"]
+
+!트위터 내가 좋아할 만한 콘텐츠
+
+twitter.com##aside[role="complementary"]
+
+!히토미 팝업 및 광고 차단
+
+||hitomi.la^$script
+
+||hitomi.la^$third-party
+
+||exosrv.com^
+
+@@bootstrap.min$domain=hitomi.la,script
+
+@@columns$domain=hitomi.la,script
+
+@@common$domain=hitomi.la,script
+
+@@date$domain=hitomi.la,script
+
+@@download$domain=hitomi.la,script
+
+@@FileSaver.min$domain=hitomi.la,script
+
+@@galleries/*$domain=hitomi.la,script
+
+@@gallery$domain=hitomi.la,script
+
+@@galleryblock$domain=hitomi.la,script
+
+@@jquery-ui.min$domain=hitomi.la,script
+
+@@jquery.hotkeys$domain=hitomi.la,script
+
+@@jquery.min$domain=hitomi.la,script
+
+@@js.cookie$domain=hitomi.la,script
+
+@@jszip.min$domain=hitomi.la,script
+
+@@jwplayer.html5$domain=hitomi.la,script
+
+@@jwplayer$domain=hitomi.la,script
+
+@@limitlists$domain=hitomi.la,script
+
+@@moment-with-locales$domain=hitomi.la,script
+
+@@moveimage$domain=hitomi.la,script
+
+@@pagination.min$domain=hitomi.la,script
+
+@@paging$domain=hitomi.la,script
+
+@@reader$domain=hitomi.la,script
+
+@@results$domain=hitomi.la,script
+
+@@search$domain=hitomi.la,script
+
+@@searchlib$domain=hitomi.la,script
+
+@@yall.min$domain=hitomi.la,script
+
+@@decode_webp$domain=hitomi.la,script
+
+@@language_support$domain=hitomi.la,script
+
+@@gg.js$domain=hitomi.la,script
