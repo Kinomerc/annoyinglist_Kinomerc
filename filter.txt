@@ -142,7 +142,7 @@ chzzk.naver.com###sidebar div[class*="_menu_logo_"]
 !최하단 footer
 chzzk.naver.com##div[class^="live_information_footer__]
 !홈화면-최상단라이브
-chzzk.naver.com##div[class*="_content_"] > section[class*="_container_"] > :nth-child(1)
+!chzzk.naver.com##div[class*="_content_"] > section[class*="_container_"] > :nth-child(1)
 chzzk.naver.com##div[class*="_content_"] > section[class*="_container_"] > :nth-child(2)
 !홈화면-N커넥트, 치지직컨텐츠(추천 콘텐츠, 같이보기, 오리지널컨텐츠), 이방송어때요, 클립추천, 신입스트리머, 팔로워돌파, 자동알고리즘
 chzzk.naver.com##section[class*="_container_"]:has([class*="_title_"]:contains(같이보기))
@@ -152,12 +152,12 @@ chzzk.naver.com##div[class*="_section_"] section[data-nlog-params*="LIVE_PERSONA
 chzzk.naver.com##div[class*="_section_"] section[data-nlog-params*="CHZZK_HOME__RECOMMENDED_CLIP"] 
 chzzk.naver.com##div[class*="_section_"] section[data-nlog-params*="CHZZK_HOME__NEW_STREAMER_OPEN_LIVE_CHANNEL"] 
 chzzk.naver.com##div[class*="_section_"] section[data-nlog-params*="LIVE_FOLLOWER_HIGH_RECORD"]
-chzzk.naver.com##div[class*="_section_"] section[data-nlog-params*="CHZZK_HOME__AUTO_RECOMMENDED_OPEN_LIVE_CHANNEL"]
+!chzzk.naver.com##div[class*="_section_"] section[data-nlog-params*="CHZZK_HOME__AUTO_RECOMMENDED_OPEN_LIVE_CHANNEL"]
 chzzk.naver.com##div[class*="_section_"] section[data-nlog-params*="VIDEO_CONTINUE"]
 !Live방송-안나오는 문제
 chzzk.naver.com#@#section[class*="_container_"]:has([class*="_title_"]:contains(같이보기))
 !Live방송-영상 내 상단영역인포
-chzzk.naver.com##div[class="player_header"] p[class^="_title"]:style(text-shadow:1px 0 1px #000,0 1px 1px #000,-1px 0 1px #000,0 -1px 1px #000,1px 1px 1px #000,-1px 1px 1px #000,-1px -1px 1px #000,1px -1px 1px #000,2px 2px 2px #000!important)
+!chzzk.naver.com##div[class="player_header"] p[class^="_title"]:style(text-shadow:1px 0 1px #000,0 1px 1px #000,-1px 0 1px #000,0 -1px 1px #000,1px 1px 1px #000,-1px 1px 1px #000,-1px -1px 1px #000,1px -1px 1px #000,2px 2px 2px #000!important)
 chzzk.naver.com##div[class="player_header"] div[class^="_header"]:style(background-image:none!important)
 !Live방송-영상 내 하단 그림자
 !chzzk.naver.com##div[class*="bottom-shadow"]
@@ -166,7 +166,7 @@ chzzk.naver.com##div[class="live_time"]
 !Live방송-n초후 광고재생 안내
 chzzk.naver.com##div[class="advertisement_guide"]
 !Live방송-클립 및 동영상
-chzzk.naver.com##div[class="_area_] > div[class^="_box_"]:has(ol[class^="_list_"])
+!chzzk.naver.com##div[class="_area_] > div[class^="_box_"]:has(ol[class^="_list_"])
 chzzk.naver.com##div[class="_area_] > div[class^="_box_"]:has(div[class^="_container_"])
 !채팅창-공지
 chzzk.naver.com#$#div[class*="item_"]:has(div[class*="filter_"]), div[class*="item_"]:has(div[class*="welcome_"]) { display: none !important; }
@@ -178,7 +178,7 @@ chzzk.naver.com##div[class*="_donation_"]
 chzzk.naver.com##a[href^="/video/"]:has(div[class*="_information_"] span[class*="_badge_"])
 chzzk.naver.com#?#div:has(> div[class*="_flicking_"]):has(a[rel="noreferrer"] > img)
 chzzk.naver.com##div:has(> div > button > svg path[d*="M7 9L11 13L15 9"]):has(div[class*="flicking-viewport"])
-chzzk.naver.com##div[id="cafeWebkit"]
+!chzzk.naver.com##div[id="cafeWebkit"]
 chzzk.naver.com##div[id="-PANEL"][role="tabpanel"] div[class*="_container_"]:has(> a[href*="/community/detail/"])
 !치지직검색-동영상탭
 !chzzk.naver.com##div[class*="_container_"] > section[class*="_section_"]:first-child > section[class*="_container_"]:last-child
@@ -239,10 +239,10 @@ youtube.com##ytd-guide-entry-renderer:has(a[href*="/content"][title="내 동영�
 youtube.com##ytd-guide-downloads-entry-renderer:has(a[href="/feed/downloads"])
 youtube.com##ytd-guide-collapsible-section-entry-renderer:has(#section-items) ytd-guide-collapsible-entry-renderer:has(a[title="더보기"]):remove()
 !사이드바-탐색/Youtube 더보기/신고 기록
-youtube.com##ytd-guide-section-renderer:has(#guide-section-title:has-text(탐색)):remove()
-youtube.com##ytd-guide-section-renderer:has(a#endpoint[title="쇼핑"]):remove()
-youtube.com##ytd-guide-section-renderer:has(a[href="/premium"]):remove()
-youtube.com##ytd-guide-section-renderer:has(a[href="/reporthistory"]):remove()
+!youtube.com##ytd-guide-section-renderer:has(#guide-section-title:has-text(탐색)):remove()
+!youtube.com##ytd-guide-section-renderer:has(a#endpoint[title="쇼핑"]):remove()
+!youtube.com##ytd-guide-section-renderer:has(a[href="/premium"]):remove()
+!youtube.com##ytd-guide-section-renderer:has(a[href="/reporthistory"]):remove()
 !사이드바-하단영역
 youtube.com##div[id="footer"][class*="ytd-guide-renderer"]:remove()
 youtube.com##div[id="footer"] { display: none !important; }
@@ -434,7 +434,7 @@ windowslatest.com##div:has(> .featured-menu-wrapper > ul > li > a[href*="google.
 techpowerup.com##article[class*="newspost"]:has(span.flag[class*="sponsored"])
 !레딧-좌측사이드바-게임/리소스
 reddit.com#?#hr[class="w-100 my-sm border-neutral-border-weak"]:nth-child(2)
-reddit.com##details[class="p-0 m-0 bg-transparent border-none rounded-none"]:has(> [aria-controls="games_section"]):has(> [aria-controls="games_section"])
+!reddit.com##details[class="p-0 m-0 bg-transparent border-none rounded-none"]:has(> [aria-controls="games_section"]):has(> [aria-controls="games_section"])
 reddit.com##nav[aria-label="Reddit 리소스"]
 !Reddit-앱에서 보기
 reddit.com##[aria-label="다음에서 Reddit 보기"]
